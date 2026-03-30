@@ -10,7 +10,7 @@
 // alert(`Legal, você terá ${idade + 25} daqui a 25 anos`);
 
 let n1 = parseFloat(prompt("Insira um primeiro número:"));
-let n2 = parseFloat(prompt("Insira um segundo número:"));
+let n2 = parseFloat(prompt("Insira um segundo número:")); 
 
 console.log(`A soma desses dois números é igual a: ${n1 + n2}`);
 
